@@ -11,13 +11,13 @@ Das Script ist [hier](https://github.com/HTWDD-RN/lora-meshtastic/blob/main/Mesh
 
 ## Auswertung
 
-Um die Daten auszuwerten und zu Plotten gibt es ein weiteres Script. Jeder Teilnehmer/Empfänger des Testchannels sollte dazu seinen Chatlog des Channels zur Verfügung stellen, dazu in der Mashtastic App lange auf eine Nachricht drücken und dann die Testnachrichten auswählen und kopieren.
+Um die Daten auszuwerten und zu Plotten gibt es ein weiteres [Script](https://github.com/HTWDD-RN/lora-meshtastic/tree/main/Meshtastic%20Netzwerkqualit%C3%A4t%20Scripte). Jeder Teilnehmer/Empfänger des Testchannels sollte dazu seinen Chatlog des Channels zur Verfügung stellen, dazu in der Mashtastic App lange auf eine Nachricht drücken und dann die Testnachrichten auswählen und kopieren.
 
 Die Nachrichten müssen in der "logs" Variable des Scriptes eingefügt werden.
 
 Das Script erstellt ein Plot über den Zeitlichenverlauf des Testzeitraums und zeigt wenn Narichten angekommen sind. Zusätzlich wird in der Konsole der Paketverlust ausgegeben pro Empfänger und pro Zeitabschnitt in dem Nachrichten angekommen sind. Da die Meshtastic Geräte nur eine bestimmte Anzahl an Empfangenen Narichen vorhalten und ältere Verloren gehen, wird im script ein Zeitabschnitt als ein Intervall definiert ohne eine Lücke von mehr als 4 Stunden.
 
-Das script ist hier zu finden.
+Das script ist [hier](https://github.com/HTWDD-RN/lora-meshtastic/tree/main/Meshtastic%20Netzwerkqualit%C3%A4t%20Scripte) zu finden.
 
 Das Auswertungsscript kann noch deutlich in dem man die Empfänger auch durch ein Script ausliest:
 * so erhält man weitere details wie die route und anzahl der hopps
