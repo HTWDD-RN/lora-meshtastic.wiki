@@ -30,6 +30,7 @@ Um eine Nacht zu überstehen sollte bereits ein Akku mit etwa einer Tagesleistun
 Um Schlechtwetterperioden ohne Ausfälle überstehen zu können ist es zu empfehlen mehrere den Akku auf mehrere Tagesleistungen zu dimensionieren, z.B 10.000 mAh wenn schlecht Wetterperioden von 5 Tagen zu erwarten sind.
 
 Quellen:
+
 Energieberechnung:
 > ESP & Bluetooth: 
 >>https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf
